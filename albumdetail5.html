@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> albumdetail5 </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial scale-1.6">
+    <style> @import url("https://use.typekit.net/vrn5tlh.css");
+ a:link {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:active {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+.container {
+    display: flex;       
+    justify-content: space-between; 
+    align-items: flex-start; 
+    gap: 20px;           
+    padding: 10px;
+}
+
+.image-side {
+    flex: 1;           
+    max-width: 300px;    
+    height: auto;       
+}
+
+.flex-content-side {
+   
+    flex: 2;             
+    display: flex;       
+    flex-direction: column; 
+    gap: 5px;           
+    padding: 5px;
+}
+.container2 {
+  display: flex;
+  background-color: transparent;
+}
+
+.container2 div {
+  background-color: #f1f1f1;
+  margin: 10px;
+  padding: 20px;
+  font-size: 24px;
+}
+    </style>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/zyb8zqz.css">
+     <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body class="bodyend">
+    <div class="container">
+    <img src="img/album_jay.png", class="images", alt="logo", width="750px", height="750px" >
+   
+    <div class="flex-content-side">
+<h1>Jay Chou: Jay/杰伦</h1>
+    <audio id="soundEffect" src="music/jaychou.mp3" preload="auto"></audio>
+    <h2> Year: 7 November 2000</h2>
+    <h2> Genre : R&B</h2>
+    <h2> Label: BMG</h2>
+    <p>Ah yes… All the Chinese-Indonesian auntie’s favourite pop star. I fondly remember them telling me that I should always strive to be like Jay Chou, somebody that works super hard on their youth and achieves great things due to that hard work and tenacity. Not only that, this is definitely a classic amongst the karaoke machine. Every time this plays, everyone gets into a state of flow, remembering every single lyric that “"Starry Mood" (星晴)” has. </p>
+    <div class="container">
+      <div class="container">
+    <div><img src="img/play.png" alt="Clickable Play" id="clickableImage", width="100",height="100"></div>
+    <div><img src="img/pause.png" alt="Clickable Play" id="clickableImage2" onclick="pauseAudio()", width="100",height="100"></div>
+    </div>
+  </div>
+    <a href="https://open.spotify.com/album/0yS6jOCvKaY6KfJ1Cpc7FZ"> <h2>Listen!</h2>
+</div>  
+</div>
+<div class="container">
+    <div class="container">
+  <div><a href="album.html"> <h1 class="bubble">go back! </h1></div>
+  <div><a href="albumdetail4.html"> <h1 class="bubble"> previous!</h1></div>  
+  <div><a href="info.html"><img src="img/logo without text.png" alt="tea", class="images", width="225px", height="225px" ></div> 
+  <div><a href="teapot.html"> <img src="img/teapotfish.png" alt="tea", class="images",  width="225px", height="225px" ></div>
+    </div>
+    <script>
+    const image = document.getElementById('clickableImage');
+    const sound = document.getElementById('soundEffect');
+
+    image.addEventListener('click', function() {
+        sound.play();
+    });
+    function pauseAudio() {
+    const image = document.getElementById('clickableImage2');
+    const sound = document.getElementById('soundEffect');
+    image.addEventListener('click', function() {
+        sound.pause();
+    });
+  }
+</script>
+</body>
+</html>

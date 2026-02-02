@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> teapot </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial scale-1.6">
+    <link rel="stylesheet" href="style.css">
+    <style> @import url("https://use.typekit.net/vrn5tlh.css");
+ input, textarea, select {
+            font-family: chinchilla, sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size:30px;
+display:block;
+padding:5px;
+animation:jitter 1500ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.1deg) skewX(-0.2deg) scale(1.001);} 
+        }
+input {
+  color: white;
+  background-color:black;
+
+}
+ a:link {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:active {
+  color: black;
+  background-color: transparent;
+  text-decoration: none;
+}
+.container {
+   display: flex;       
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.container div {
+  background-color: transparent;
+  margin: 0px;
+  padding: 0px;
+  font-size: 12px;
+}
+* {box-sizing: border-box}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+.slideshow-container {
+  max-width: 500px;
+  position: relative;
+  margin: auto;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color:black;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+    </style>
+    <link rel="stylesheet" href="https://use.typekit.net/vrn5tlh.css">
+     <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body class="bodymiddle">
+<div id="tealoop">
+
+</div>
+<h1> contribute to the growing music room!</h1>
+  <div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">fish!</div>
+  <img src="img/teapotfish.png" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">face!</div>
+  <img src="img/teapotface.png" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">cat!</div>
+  <img src="img/teapotcat.png" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">monkey!</div>
+  <img src="img/teapotmonkey.png" style="width:100%">
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">turtle!</div>
+  <img src="img/teapotturtle.png" style="width:100%">
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+  <span class="dot" onclick="currentSlide(4)"></span> 
+  <span class="dot" onclick="currentSlide(5)"></span> 
+</div>
+       <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="f83d06d4-b024-4510-b5a0-23864ce0c508">
+ <h4>Name:</h4>
+<textarea name="Name" rows="1" cols="50"></textarea>
+<h4>E-Mail:</h4>
+<textarea name="E-Mail" rows="1" cols="60"></textarea>
+<div></div>
+<h4>Album Name:</h4>
+<textarea name="Name" rows="1" cols="50"></textarea>
+<h4>Published:</h4>
+<textarea name="Published" rows="1" cols="50"></textarea>
+<h4>Genre:</h4>
+<textarea name="Genre" rows="1" cols="50"></textarea>
+<h4>Publisher:</h4>
+<textarea name="Publisher" rows="1" cols="50"></textarea>
+<h4>Where To Listen:</h4>
+<textarea name="Location" rows="1" cols="100"></textarea>
+<h4>Memory:</h4>
+<textarea name="Memory" rows="5" cols="100"></textarea>
+<br>
+<input type="submit" value="Send"> <br>
+<input type ="reset" value="Reset">
+</form> 
+</div>  
+    <div class="container">
+  <div><a href="home.html"> <h1 class="bubble">go back! </h1></div>
+  <div><a href="info.html"><img src="img/logo without text.png" alt="tea", class="images", width="225px", height="225px" ></div> 
+  <div><a href="album.html"> <img src="img/speakertransparent.png" alt="tea", class="images", width="150px", height="225px" ></div>
+    </div>
+
+    <script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+
+</body>
+
+</html>

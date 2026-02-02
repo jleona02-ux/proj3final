@@ -1,0 +1,240 @@
+body {
+  cursor: url(img/cursor2.png), auto;
+}
+.bodystart {
+    cursor: url(img/cursor2.png), auto;
+    background-image: url(img/livingroom1rev.png);
+    background-repeat: no-repeat; 
+    background-size:cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    background-blend-mode: overlay;
+}
+.bodymiddle {
+    cursor: url(img/cursor2.png), auto;
+    background-image: url(img/livingroom2rev.png);
+    background-repeat: no-repeat; 
+    background-size:cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+}
+.bodyend {
+    cursor: url(img/cursor2.png), auto;
+    background-image: url(img/livingroom3rev.png); 
+    background-repeat: no-repeat; 
+    background-size:cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+}
+h1{
+    font-family: chinchilla, sans-serif;
+font-weight: 800;
+font-style: normal;
+font-size:60px;
+display:block;
+text-align:center;
+animation:jitter 800ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.5deg) skewX(-1.0deg) scale(1.005);} 
+}
+h2{
+    font-family: chinchilla, sans-serif;
+font-weight: 800;
+font-style: normal;
+font-size:40px;
+display:block;
+text-align:center;
+animation:jitter 800ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.2deg) skewX(-0.4deg) scale(1.005);} 
+}
+h3{
+      font-family: chinchilla, sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size:24px;
+display:block;
+animation:jitter 800ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.4deg) skewX(-0.8deg) scale(1.005);} 
+}
+p{
+      font-family: chinchilla, sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size:30px;
+display:block;
+text-align:center;
+animation:jitter 1000ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.1deg) skewX(-0.2deg) scale(1.001);} 
+}
+.numbertext{
+      font-family: chinchilla, sans-serif;
+font-weight: 800;
+font-style: normal;
+font-size:60px;
+display:block;
+text-align:center;
+animation:jitter 1000ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.1deg) skewX(-0.2deg) scale(1.001);} 
+}
+h4{
+      font-family: chinchilla, sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size:30px;
+display:block;
+text-align:left;
+animation:jitter 800ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.1deg) skewX(-0.2deg) scale(1.001);} 
+}
+.move-down {
+  margin-top: 150px;
+}
+.move-right {
+  margin-left:13%;
+}
+.images {
+  cursor: url(img/cursor2.png); 
+  animation:jitter 1000ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.2deg) skewX(-0.4deg) scale(1.002);} 
+}
+.images:hover {
+  transform: scale(1.10); 
+}
+.bubble:hover {
+  transform:scale(1.10);
+}
+.form{
+      font-family: chinchilla, sans-serif;
+font-weight: 400;
+font-style: normal;
+background-color:white;
+font-size:24px;
+display:block;
+text-align:center;
+border:5px;
+border-color:black;
+border-radius: 5px;
+padding:5px;
+animation:jitter 400ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.2deg) skewX(-0.4deg) scale(1.002);} 
+}
+.boxlogo1 {
+    background-image: url("img/logo\ with\ text.png");
+    background-size:cover;
+    background-position:center;
+    width: 550px;
+    height:500px;
+    position:relative;
+    left:32%;
+    top: 120px;
+    justify-content:center;
+  align-items: center;
+  animation:jitter 1000ms linear infinite;color:black;}
+@keyframes jitter{ 50%{transform:skewY(0.2deg) skewX(-0.4deg) scale(1.002);} 
+}
+.boxlogo2 {
+    background-image: url("img/logo\ without\ text.png");
+    background-size:cover;
+    background-position:center;
+    width: 550px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxteapotmain {
+    background-image: url("img/teapotfish.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+  
+}
+.jitter-text {
+  animation: jitter 0.1s infinite;
+
+}
+.boxteapotvary {
+    background-image: url("img/logo\ with\ text.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxvinylmain {
+    background-image: url("img/speakertransparent.png");
+    background-size:cover;
+    background-position:center;
+    width: 550px;
+    height: 800px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxalbumutha {
+    background-image: url("img/album_utha.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxalbumdewa {
+    background-image: url("img/album_dewa.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxalbumhikaru {
+    background-image: url("img/album_hikaru.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxalbumjay {
+    background-image: url("img/album_jay.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+.boxalbumearth {
+    background-image: url("img/album_earth.png");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+}
+
+.jittery p{animation:jitter 200ms linear infinite;color:black;display:inline-block}
+@keyframes jitter{ 50%{transform:skewY(0.7deg) skewX(-0.7deg) scale(1.006);} }
